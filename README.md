@@ -27,21 +27,18 @@ solve hard problems on Codeforces as [ShadowSlayer1](https://codeforces.com/prof
 
 ## Featured
 
-<a href="https://zuhaib2525.github.io/bulkhead/"><img src="art/heist.webp" width="100%" alt="bulkhead: a thief fools the AI, and the payment is still blocked"></a>
+<a href="https://zuhaib2525.github.io/bulkhead/"><img src="art/bulkhead.svg" width="100%" alt="bulkhead"></a>
 
-**[Try to rob it](https://zuhaib2525.github.io/bulkhead/)**, live in your browser.
 **[bulkhead](https://github.com/zuhaib2525/bulkhead)** runs AI employees that stay safe even when the model has been
-hijacked by a poisoned email or web page. It follows where every piece of data came from, so an attacker's words can
-never choose a recipient or an amount. On the AgentDojo benchmark, 0 of 609 attacks got an action through and all 97
-tasks still get done, 52 of them without asking a person. A search through 1.4 million strategies found no way around
-it.
+hijacked by a poisoned email or web page. On the AgentDojo benchmark, 0 of 609 attacks got an action through and all
+97 tasks still get done, 52 of them without asking a person. **[Try to rob it in your
+browser](https://zuhaib2525.github.io/bulkhead/)**.
 
-<a href="https://zuhaib2525.github.io/parley/"><img src="art/storm.webp" width="100%" alt="parley: lightning strikes a server, and nothing is lost"></a>
+<a href="https://zuhaib2525.github.io/parley/"><img src="art/parley.svg" width="100%" alt="parley"></a>
 
-**[Strike it with lightning](https://zuhaib2525.github.io/parley/)**, live in your browser.
 **[parley](https://github.com/zuhaib2525/parley)** is a replicated key-value store in C++20 that keeps its promises
-through crashes, network splits and rotting disks. A simulator replays any disaster from a single number, and it
-catches all 18 bugs I planted, including the famous one from Figure 8 of the Raft paper.
+through crashes, network splits and rotting disks. It has been through 1.78 million simulated crashes without losing a
+confirmed write. **[Strike it with lightning in your browser](https://zuhaib2525.github.io/parley/)**.
 
 <a href="https://github.com/zuhaib2525/stowage"><img src="art/stowage.svg" width="100%" alt="stowage"></a>
 
