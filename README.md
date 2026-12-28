@@ -4,10 +4,18 @@ I'm Zuhaib, a computer engineering student graduating in 2027. I work on databas
 systems, and I build AI products. I compete on Codeforces as
 [ShadowSlayer1](https://codeforces.com/profile/ShadowSlayer1).
 
-## Currently building
+## Featured: wedge
 
-**wedge**, a query engine in C++20 for joins that form a cycle, such as finding triangles and cliques in a graph.
-It will be public here soon.
+<a href="https://github.com/zuhaib2525/wedge"><img src="art/wedge.svg" width="100%" alt="wedge"></a>
+
+**[wedge](https://github.com/zuhaib2525/wedge)** is a query engine in C++20 for joins that form a cycle, such as
+finding triangles and cliques in a graph. On a graph with 819,090 edges it counts every triangle in 109 ms, where
+DuckDB takes 1,463 ms and Kùzu 1,277 ms. DuckDB is still faster on simple lookups, and the
+[README](https://github.com/zuhaib2525/wedge#results) has the full results and the hardware they ran on.
+
+## Next
+
+A version of wedge that runs inside DuckDB and takes over the cyclic part of a SQL query.
 
 ## Selected work
 
