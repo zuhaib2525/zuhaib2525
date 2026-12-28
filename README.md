@@ -4,6 +4,12 @@ I'm Zuhaib, a computer engineering student graduating in 2027. I work on the sys
 machine learning, and I build AI products. I compete on Codeforces as
 [ShadowSlayer1](https://codeforces.com/profile/ShadowSlayer1).
 
+<p>
+<a href="https://www.linkedin.com/in/zuhaibiqbal25/"><img src="art/linkedin.svg" height="42" alt="Connect on LinkedIn"></a>
+<a href="https://github.com/zuhaib2525/stowage"><img src="art/to-stowage.svg" height="42" alt="stowage"></a>
+<a href="https://github.com/zuhaib2525/wedge"><img src="art/to-wedge.svg" height="42" alt="wedge"></a>
+</p>
+
 ## Featured
 
 <a href="https://github.com/zuhaib2525/stowage"><img src="art/stowage.svg" width="100%" alt="stowage"></a>
@@ -12,11 +18,15 @@ machine learning, and I build AI products. I compete on Codeforces as
 planned in advance. It cuts the memory of a ResNet-50 training step by 29% with bit-identical results. On eleven
 hard placement problems published by Google, its solver is faster than theirs in the median on every one.
 
+<img src="art/replay.svg" width="100%" alt="Every allocation of a ResNet-50 training step appearing in one block of memory">
+
 <a href="https://github.com/zuhaib2525/wedge"><img src="art/wedge.svg" width="100%" alt="wedge"></a>
 
 **[wedge](https://github.com/zuhaib2525/wedge)** is a query engine in C++20 for joins that form a cycle, such as
 finding triangles and cliques in a graph. On a graph with 819,090 edges it counts every triangle in 109 ms, where
 DuckDB takes 1,463 ms and Kùzu 1,277 ms. DuckDB is still faster on simple lookups.
+
+<img src="art/race.svg" width="100%" alt="Counting 2,273,700 triangles: wedge takes 109 ms, Kùzu 1,277 ms and DuckDB 1,463 ms">
 
 ## Selected work
 
