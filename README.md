@@ -1,21 +1,22 @@
 <img src="art/banner.svg" width="100%" alt="Zuhaib Iqbal. A mountain observatory at dusk under a constellation.">
 
-I'm Zuhaib, a computer engineering student graduating in 2027. I work on database internals and machine learning
-systems, and I build AI products. I compete on Codeforces as
+I'm Zuhaib, a computer engineering student graduating in 2027. I work on the systems underneath databases and
+machine learning, and I build AI products. I compete on Codeforces as
 [ShadowSlayer1](https://codeforces.com/profile/ShadowSlayer1).
 
-## Featured: wedge
+## Featured
+
+<a href="https://github.com/zuhaib2525/stowage"><img src="art/stowage.svg" width="100%" alt="stowage"></a>
+
+**[stowage](https://github.com/zuhaib2525/stowage)** runs PyTorch training and inference inside one block of memory
+planned in advance. It cuts the memory of a ResNet-50 training step by 29% with bit-identical results. On eleven
+hard placement problems published by Google, its solver is faster than theirs in the median on every one.
 
 <a href="https://github.com/zuhaib2525/wedge"><img src="art/wedge.svg" width="100%" alt="wedge"></a>
 
 **[wedge](https://github.com/zuhaib2525/wedge)** is a query engine in C++20 for joins that form a cycle, such as
 finding triangles and cliques in a graph. On a graph with 819,090 edges it counts every triangle in 109 ms, where
-DuckDB takes 1,463 ms and Kùzu 1,277 ms. DuckDB is still faster on simple lookups, and the
-[README](https://github.com/zuhaib2525/wedge#results) has the full results and the hardware they ran on.
-
-## Next
-
-A version of wedge that runs inside DuckDB and takes over the cyclic part of a SQL query.
+DuckDB takes 1,463 ms and Kùzu 1,277 ms. DuckDB is still faster on simple lookups.
 
 ## Selected work
 
