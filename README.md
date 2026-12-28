@@ -4,11 +4,12 @@ I'm Zuhaib, a computer engineering student graduating in 2027. I work on the sys
 machine learning, and I build AI products. I compete on Codeforces as
 [ShadowSlayer1](https://codeforces.com/profile/ShadowSlayer1).
 
-<p>
-<a href="https://www.linkedin.com/in/zuhaibiqbal25/"><img src="art/linkedin.svg" height="42" alt="Connect on LinkedIn"></a>
-<a href="https://github.com/zuhaib2525/stowage"><img src="art/to-stowage.svg" height="42" alt="stowage"></a>
-<a href="https://github.com/zuhaib2525/wedge"><img src="art/to-wedge.svg" height="42" alt="wedge"></a>
-</p>
+<table>
+<tr>
+<td width="50%"><a href="https://www.linkedin.com/in/zuhaibiqbal25/"><img src="art/link-linkedin.svg" width="100%" alt="LinkedIn: connect with me"></a></td>
+<td width="50%"><a href="https://codeforces.com/profile/ShadowSlayer1"><img src="art/link-codeforces.svg" width="100%" alt="Codeforces: see my profile"></a></td>
+</tr>
+</table>
 
 ## Featured
 
@@ -66,6 +67,6 @@ genuine notes from counterfeits, using OpenCV features and three models that vot
 </tr>
 </table>
 
-## Tools I use
+<img src="art/orbit.svg" width="100%" alt="Tools I use: C++, Python, PyTorch, Java, JavaScript, OpenCV, scikit-learn and Next.js">
 
-<p><img src="https://img.shields.io/badge/C%2B%2B-1B3557?style=flat-square&logo=cplusplus&logoColor=F8EBD3" alt="C++">&nbsp;<img src="https://img.shields.io/badge/Python-1F5B63?style=flat-square&logo=python&logoColor=F8EBD3" alt="Python">&nbsp;<img src="https://img.shields.io/badge/Java-54325A?style=flat-square&logo=openjdk&logoColor=F8EBD3" alt="Java">&nbsp;<img src="https://img.shields.io/badge/JavaScript-8A3B2C?style=flat-square&logo=javascript&logoColor=F8EBD3" alt="JavaScript">&nbsp;<img src="https://img.shields.io/badge/PyTorch-1D4A41?style=flat-square&logo=pytorch&logoColor=F8EBD3" alt="PyTorch">&nbsp;<img src="https://img.shields.io/badge/scikit--learn-1B3557?style=flat-square&logo=scikitlearn&logoColor=F8EBD3" alt="scikit-learn">&nbsp;<img src="https://img.shields.io/badge/OpenCV-1F5B63?style=flat-square&logo=opencv&logoColor=F8EBD3" alt="OpenCV">&nbsp;<img src="https://img.shields.io/badge/Next.js-54325A?style=flat-square&logo=nextdotjs&logoColor=F8EBD3" alt="Next.js"></p>
+<a href="https://www.linkedin.com/in/zuhaibiqbal25/"><img src="art/train.svg" width="100%" alt="Say hello on LinkedIn"></a>
