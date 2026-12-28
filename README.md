@@ -1,8 +1,17 @@
 <img src="art/banner.svg" width="100%" alt="Zuhaib Iqbal. A mountain observatory at dusk under a constellation.">
 
-I'm Zuhaib, a computer engineering student graduating in 2027. I work on the systems underneath databases and
-machine learning, and I build AI products. I compete on Codeforces as
+### I build the parts of software that most people never see.
+
+I wrote a memory allocator that trains ResNet-50 in **29% less memory**, and a query engine that counts triangles in
+a graph **13 times faster than DuckDB**. Both are open source, tested on every push, and come with benchmarks you can
+run yourself, including the ones they lose.
+
+I'm Zuhaib, a computer engineering student graduating in 2027. I work in C++ and Python on the systems underneath
+databases and machine learning, and I build AI products. I compete on Codeforces as
 [ShadowSlayer1](https://codeforces.com/profile/ShadowSlayer1).
+
+**I'm open to roles in systems, ML infrastructure and AI. The quickest way to reach me is
+[LinkedIn](https://www.linkedin.com/in/zuhaibiqbal25/).**
 
 <p align="center">
 <a href="https://www.linkedin.com/in/zuhaibiqbal25/"><img src="art/link-linkedin.svg" width="49%" alt="LinkedIn: connect with me"></a>
