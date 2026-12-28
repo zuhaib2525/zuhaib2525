@@ -4,12 +4,10 @@ I'm Zuhaib, a computer engineering student graduating in 2027. I work on the sys
 machine learning, and I build AI products. I compete on Codeforces as
 [ShadowSlayer1](https://codeforces.com/profile/ShadowSlayer1).
 
-<table>
-<tr>
-<td width="50%"><a href="https://www.linkedin.com/in/zuhaibiqbal25/"><img src="art/link-linkedin.svg" width="100%" alt="LinkedIn: connect with me"></a></td>
-<td width="50%"><a href="https://codeforces.com/profile/ShadowSlayer1"><img src="art/link-codeforces.svg" width="100%" alt="Codeforces: see my profile"></a></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://www.linkedin.com/in/zuhaibiqbal25/"><img src="art/link-linkedin.svg" width="49%" alt="LinkedIn: connect with me"></a>
+<a href="https://codeforces.com/profile/ShadowSlayer1"><img src="art/link-codeforces.svg" width="49%" alt="Codeforces: see my profile"></a>
+</p>
 
 ## Featured
 
