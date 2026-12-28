@@ -17,7 +17,7 @@ machine learning, and I build AI products. I compete on Codeforces as
 planned in advance. It cuts the memory of a ResNet-50 training step by 29% with bit-identical results. On eleven
 hard placement problems published by Google, its solver is faster than theirs in the median on every one.
 
-<img src="art/replay.svg" width="100%" alt="Every allocation of a ResNet-50 training step appearing in one block of memory">
+<img src="art/memory.svg" width="100%" alt="One ResNet-50 training step takes 1,163 MiB with PyTorch and 827 MiB with stowage, 29% less">
 
 <a href="https://github.com/zuhaib2525/wedge"><img src="art/wedge.svg" width="100%" alt="wedge"></a>
 
