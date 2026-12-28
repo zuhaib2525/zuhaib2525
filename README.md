@@ -49,11 +49,4 @@ genuine notes from counterfeits, using OpenCV features and three models that vot
 
 ## Tools I use
 
-<img src="https://img.shields.io/badge/C%2B%2B-1B3557?style=flat-square&logo=cplusplus&logoColor=F8EBD3" alt="C++">
-<img src="https://img.shields.io/badge/Python-1F5B63?style=flat-square&logo=python&logoColor=F8EBD3" alt="Python">
-<img src="https://img.shields.io/badge/Java-54325A?style=flat-square&logo=openjdk&logoColor=F8EBD3" alt="Java">
-<img src="https://img.shields.io/badge/JavaScript-8A3B2C?style=flat-square&logo=javascript&logoColor=F8EBD3" alt="JavaScript">
-<img src="https://img.shields.io/badge/PyTorch-1D4A41?style=flat-square&logo=pytorch&logoColor=F8EBD3" alt="PyTorch">
-<img src="https://img.shields.io/badge/scikit--learn-1B3557?style=flat-square&logo=scikitlearn&logoColor=F8EBD3" alt="scikit-learn">
-<img src="https://img.shields.io/badge/OpenCV-1F5B63?style=flat-square&logo=opencv&logoColor=F8EBD3" alt="OpenCV">
-<img src="https://img.shields.io/badge/Next.js-54325A?style=flat-square&logo=nextdotjs&logoColor=F8EBD3" alt="Next.js">
+<p><img src="https://img.shields.io/badge/C%2B%2B-1B3557?style=flat-square&logo=cplusplus&logoColor=F8EBD3" alt="C++">&nbsp;<img src="https://img.shields.io/badge/Python-1F5B63?style=flat-square&logo=python&logoColor=F8EBD3" alt="Python">&nbsp;<img src="https://img.shields.io/badge/Java-54325A?style=flat-square&logo=openjdk&logoColor=F8EBD3" alt="Java">&nbsp;<img src="https://img.shields.io/badge/JavaScript-8A3B2C?style=flat-square&logo=javascript&logoColor=F8EBD3" alt="JavaScript">&nbsp;<img src="https://img.shields.io/badge/PyTorch-1D4A41?style=flat-square&logo=pytorch&logoColor=F8EBD3" alt="PyTorch">&nbsp;<img src="https://img.shields.io/badge/scikit--learn-1B3557?style=flat-square&logo=scikitlearn&logoColor=F8EBD3" alt="scikit-learn">&nbsp;<img src="https://img.shields.io/badge/OpenCV-1F5B63?style=flat-square&logo=opencv&logoColor=F8EBD3" alt="OpenCV">&nbsp;<img src="https://img.shields.io/badge/Next.js-54325A?style=flat-square&logo=nextdotjs&logoColor=F8EBD3" alt="Next.js"></p>
