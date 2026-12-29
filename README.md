@@ -14,9 +14,9 @@ over the model completely. None of them got a single action through.
 **Servers crash and disks lie, so I built a database core that survives both.** I simulated more than a million
 crashes to prove it to myself.
 
-I'm Zuhaib. I write C++ close to the metal, train models, and build AI products on top. When I want to relax, I
-solve hard problems on Codeforces as [ShadowSlayer1](https://codeforces.com/profile/ShadowSlayer1). I graduate in
-2027.
+I'm **Zuhaib Iqbal**, a software and AI engineer, builder and founder. I write C++ close to the metal, train models,
+and build AI products on top. When I want to relax, I solve hard problems on Codeforces as
+[ShadowSlayer1](https://codeforces.com/profile/ShadowSlayer1). I graduate in 2027.
 
 **Got something slow, huge or supposedly impossible? [Send it my way](https://www.linkedin.com/in/zuhaibiqbal25/).**
 
